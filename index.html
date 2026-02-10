@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dayly Technologies - Building innovative software solutions for e-commerce, fintech, and social platforms">
+    <title>Dayly Technologies - Software Development Company</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-text">Dayly</span>
+                    <span class="logo-subtitle">Technologies</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#tech">Tech Stack</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="hero-3d-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+                <div class="shape shape-6"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Innovative Software</span><br>
+                    Solutions for Modern Business
+                </h1>
+                <p class="hero-subtitle">
+                    We design and develop scalable digital products using cutting-edge web, mobile, cloud, and blockchain technologies.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Our Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+        <!-- Canva-style wave divider -->
+        <div class="section-wave section-wave--hero" aria-hidden="true">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="var(--bg-primary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Dayly Technologies</h2>
+                <p class="section-subtitle">Building the future of digital experiences</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        Dayly Technologies is a software development company focused on building innovative solutions for e-commerce, fintech, and social platforms.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🛒</div>
+                            <h3>E-commerce Systems</h3>
+                            <p>Complete marketplace solutions with payment integration</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💰</div>
+                            <h3>Wallet & Payment Platforms</h3>
+                            <p>Secure digital wallet systems with multi-currency support</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💬</div>
+                            <h3>Community & Messaging Apps</h3>
+                            <p>Real-time chat and social networking platforms</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🚀</div>
+                            <h3>Fintech Applications</h3>
+                            <p>Modern financial technology solutions for web and mobile</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-wave section-wave--about" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0 80L48 70C96 60 192 40 288 35C384 30 480 40 576 45C672 50 768 50 864 45C960 40 1056 30 1152 25C1248 20 1344 20 1392 20L1440 20V80H0Z" fill="var(--bg-secondary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Projects</h2>
+                <p class="section-subtitle">Innovative solutions built with modern technology</p>
+            </div>
+            <div class="projects-grid">
+                <!-- CatchApp -->
+                <div class="project-card" data-project="catchapp">
+                    <div class="project-icon">🚀</div>
+                    <h3 class="project-name">CatchApp</h3>
+                    <p class="project-description">Social video & content platform with real-time messaging, profile pages, and media grids. Built with Firebase backend for seamless real-time features.</p>
+                    <div class="project-tags">
+                        <span class="tag">Social Media</span>
+                        <span class="tag">Video Platform</span>
+                        <span class="tag">Real-time Chat</span>
+                    </div>
+                </div>
+
+                <!-- Foodie -->
+                <div class="project-card" data-project="foodie">
+                    <div class="project-icon">🍔</div>
+                    <h3 class="project-name">Foodie</h3>
+                    <p class="project-description">Restaurant & food ordering application with comprehensive menu management and streamlined customer ordering flow. Full backend integration for order processing.</p>
+                    <div class="project-tags">
+                        <span class="tag">E-commerce</span>
+                        <span class="tag">Food Delivery</span>
+                        <span class="tag">Order Management</span>
+                    </div>
+                </div>
+
+                <!-- Square/Dsquare -->
+                <div class="project-card" data-project="square">
+                    <div class="project-icon">🧩</div>
+                    <h3 class="project-name">Square / Dsquare</h3>
+                    <p class="project-description">Community-based chat application for schools & workplace communities. Features group chats, messaging, and community management. Built with React Native (Expo) + Firebase.</p>
+                    <div class="project-tags">
+                        <span class="tag">Community</span>
+                        <span class="tag">Messaging</span>
+                        <span class="tag">React Native</span>
+                    </div>
+                </div>
+
+                <!-- Dayly Wallet -->
+                <div class="project-card featured" data-project="wallet">
+                    <div class="project-icon">💰</div>
+                    <h3 class="project-name">Dayly Wallet</h3>
+                    <p class="project-description">Digital wallet system with PayPal integration, peer-to-peer transfers, and multi-currency support. Firebase Functions backend. Designed for future crypto & fiat expansion.</p>
+                    <div class="project-tags">
+                        <span class="tag">Fintech</span>
+                        <span class="tag">Payments</span>
+                        <span class="tag">Blockchain-Ready</span>
+                    </div>
+                </div>
+
+                <!-- AnyBet -->
+                <div class="project-card" data-project="anybet">
+                    <div class="project-icon">🎲</div>
+                    <h3 class="project-name">AnyBet</h3>
+                    <p class="project-description">Betting & social gaming platform with user ranking system, avatar customization, and gamified profiles. Features card-based & chess-inspired avatars with Firebase Authentication.</p>
+                    <div class="project-tags">
+                        <span class="tag">Gaming</span>
+                        <span class="tag">Social</span>
+                        <span class="tag">Gamification</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-wave section-wave--projects" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0 0L60 10C120 20 240 40 360 45C480 50 600 40 720 35C840 30 960 35 1080 40C1200 45 1320 50 1380 52.5L1440 55V0H0Z" fill="var(--bg-primary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="tech-stack" id="tech">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technology Stack</h2>
+                <p class="section-subtitle">Modern tools and frameworks we use</p>
+            </div>
+            <div class="tech-content">
+                <div class="tech-category">
+                    <h3 class="tech-category-title">Frontend</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">React</div>
+                        <div class="tech-item">React Native (Expo)</div>
+                        <div class="tech-item">TypeScript</div>
+                        <div class="tech-item">HTML5 / CSS3</div>
+                        <div class="tech-item">JavaScript (ES6+)</div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 class="tech-category-title">Backend</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">Firebase</div>
+                        <div class="tech-item">Firestore</div>
+                        <div class="tech-item">Cloud Functions</div>
+                        <div class="tech-item">Azure Functions</div>
+                        <div class="tech-item">Node.js</div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 class="tech-category-title">Payments & Finance</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">PayPal</div>
+                        <div class="tech-item">PayFast</div>
+                        <div class="tech-item">Crypto Wallets</div>
+                        <div class="tech-item">Stablecoins</div>
+                        <div class="tech-item">Lightning Network</div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3 class="tech-category-title">Infrastructure</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">Firebase Hosting</div>
+                        <div class="tech-item">Azure Cloud</div>
+                        <div class="tech-item">Firestore DB</div>
+                        <div class="tech-item">SQL Databases</div>
+                        <div class="tech-item">Azure Tables</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-wave section-wave--tech" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0 80L48 70C96 60 192 40 288 35C384 30 480 40 576 45C672 50 768 50 864 45C960 40 1056 30 1152 25C1248 20 1344 20 1392 20L1440 20V80H0Z" fill="var(--bg-secondary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's build something amazing together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@dayly.site</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h4>Services</h4>
+                            <p>Custom Software Development</p>
+                            <p>Mobile & Web Applications</p>
+                            <p>Payment & Fintech Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="section-wave section-wave--contact" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0 80L60 65C120 50 240 20 360 10C480 0 600 10 720 25C840 40 960 50 1080 55C1200 60 1320 55 1380 52.5L1440 50V80H0Z" fill="var(--bg-dark)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">Dayly</span>
+                        <span class="logo-subtitle">Technologies</span>
+                    </div>
+                    <p class="footer-tagline">Building innovative software solutions for the modern world.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#tech">Tech Stack</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li>Web Development</li>
+                            <li>Mobile Apps</li>
+                            <li>Fintech Solutions</li>
+                            <li>E-commerce Platforms</li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="terms.html">Terms of Use</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dayly Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
